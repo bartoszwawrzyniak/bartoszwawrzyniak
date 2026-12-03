@@ -35,7 +35,7 @@ A community of people from Poznań, the Wielkopolska region and all of western P
 
 | Project | Description | Language |
 |---|---|---|
-| [**Agent Office**](https://github.com/bartoszwawrzyniak/copilot-studio-agent-office) | A pixel-art office in SharePoint that shows what your Copilot Studio agents are doing: web part, status list and a sample agent | English |
+| [**Agent Office**](https://github.com/bartoszwawrzyniak/copilot-studio-agent-office) | A pixel-art office in SharePoint that shows what your Copilot Studio agents are doing: web part, status list and a sample agent. [Live demo](https://bartoszwawrzyniak.github.io/copilot-studio-agent-office/) | English |
 | [**Copilot Studio Skills**](https://github.com/bartoszwawrzyniak/copilot-studio-skills) | 24 ready-to-upload skills for building agents and for cybersecurity work | English |
 | [**Copilot po Polsku**](https://github.com/bartoszwawrzyniak/copilot-po-polsku) | 34 prompts for Microsoft 365 Copilot and Copilot Studio, each with step-by-step instructions | Polish |
 
