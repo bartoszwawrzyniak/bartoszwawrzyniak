@@ -1,51 +1,52 @@
-# Cześć, tu Bartosz Wawrzyniak 👋
+# Hi, I'm Bartosz Wawrzyniak 👋
 
 **AI Architect · Copilot Studio · Microsoft 365 Copilot · Power Platform**
 
-Projektuję i wdrażam agentów AI oraz automatyzacje procesów na platformie Microsoft. Prowadzę firmę [MakeFlow Solutions](https://makeflowsolutions.pl) i jestem założycielem West Poland Power Platform Community.
+I design and deploy AI agents and process automation on the Microsoft platform. I run [MakeFlow Solutions](https://makeflowsolutions.pl) and I'm the founder of the West Poland Power Platform Community.
 
-Nie interesuje mnie AI dla samego AI. Interesują mnie rozwiązania, które oszczędzają czas, porządkują procesy i pomagają ludziom skupić się na tym, co ważne.
+I'm not interested in AI for its own sake. I'm interested in solutions that save time, bring order to processes and let people focus on what matters.
 
-## Czym się zajmuję
+## What I do
 
-- **Agenci AI** w Copilot Studio i Microsoft 365 Copilot
-- **Automatyzacje i aplikacje** w Power Platform
-- **Governance i ALM:** polityki DLP, środowiska Dev, Test i Prod
-- **Warsztaty i szkolenia:** od pierwszego promptu do działającego agenta
+- **AI agents** in Copilot Studio and Microsoft 365 Copilot
+- **Automation and apps** in Power Platform
+- **Governance and ALM:** data loss prevention policies and Dev, Test and Prod environments
+- **Workshops and training:** from the first prompt to a working agent
 
 ## West Poland Power Platform Community
 
-<img src="assets/wpppc-logo.png" alt="Logo West Poland Power Platform Community: poznańskie koziołki, ratusz i rogal" width="220" align="right">
+<img src="assets/wpppc-logo.png" alt="West Poland Power Platform Community logo: the Poznań goats, the town hall and a St. Martin's croissant" width="220" align="right">
 
-Społeczność osób z Poznania, Wielkopolski i całej zachodniej Polski, które budują rozwiązania w Power Platform i Copilot Studio albo dopiero chcą zacząć.
+A community of people from Poznań, the Wielkopolska region and all of western Poland who build with Power Platform and Copilot Studio, or want to start.
 
-**Co robimy:** organizujemy meetupy, warsztaty i prezentacje. Pokazujemy konkretne wdrożenia, nowości z ekosystemu Microsoft i wnioski z własnych projektów. Zostaje też czas na rozmowy i poznanie ludzi z branży.
+**What we do:** we organize meetups, workshops and talks. We share real projects, news from the Microsoft ecosystem and lessons from our own work. There is always time to talk and meet people from the industry.
 
-**O czym rozmawiamy:** Copilot Studio i agenci AI, Power Apps, Power Automate, Power BI i Power Pages.
+**What we talk about:** Copilot Studio and AI agents, Power Apps, Power Automate, Power BI and Power Pages.
 
-**Dla kogo:** dla praktyków, pasjonatów i osób początkujących. Doświadczenie nie jest wymagane.
+**Who it's for:** professionals, enthusiasts and beginners. No experience needed.
 
-**Chcesz wystąpić?** Szukamy nowych głosów. Napisz do mnie na [LinkedIn](https://www.linkedin.com/in/b-wawrzyniak/), także jeśli to Twoja pierwsza prezentacja.
+**Want to speak?** We're looking for new voices. Message me on [LinkedIn](https://www.linkedin.com/in/b-wawrzyniak/), even if it would be your first talk.
 
-➡️ [Dołącz do grupy na stronie Power Platform Community](https://community.powerplatform.com/usergroups/details/?groupid=2de57b9a-6161-435c-a1a4-acb44143ad94)
+➡️ [Join the group on the Power Platform Community site](https://community.powerplatform.com/usergroups/details/?groupid=2de57b9a-6161-435c-a1a4-acb44143ad94)
 
 <br clear="right">
 
-## Projekty
+## Projects
 
-| Projekt | Opis |
-|---|---|
-| [**Copilot po Polsku**](https://github.com/bartoszwawrzyniak/copilot-po-polsku) | 34 gotowe prompty do Microsoft 365 Copilot i Copilot Studio, każdy z instrukcją krok po kroku |
+| Project | Description | Language |
+|---|---|---|
+| [**Copilot Studio Skills**](https://github.com/bartoszwawrzyniak/copilot-studio-skills) | 24 ready-to-upload skills for building agents and for cybersecurity work | English |
+| [**Copilot po Polsku**](https://github.com/bartoszwawrzyniak/copilot-po-polsku) | 34 prompts for Microsoft 365 Copilot and Copilot Studio, each with step-by-step instructions | Polish |
 
-## Certyfikaty Microsoft
+## Microsoft certifications
 
 - **AB-731** AI Transformation Leader
 - **AB-730** AI Business Professional
 
-## Kontakt
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/b-wawrzyniak/) · [makeflowsolutions.pl](https://makeflowsolutions.pl) · [#CopilotPoPolsku](https://makeflowsolutions.pl/copilot/)
 
 ---
 
-**In English:** AI Architect building AI agents and process automation with Copilot Studio, Microsoft 365 Copilot and Power Platform. Owner of MakeFlow Solutions and founder of the West Poland Power Platform Community, based around Poznań, Poland.
+**Po polsku:** projektuję i wdrażam agentów AI oraz automatyzacje w Copilot Studio, Microsoft 365 Copilot i Power Platform. Prowadzę MakeFlow Solutions i jestem założycielem West Poland Power Platform Community.
